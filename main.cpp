@@ -1,3 +1,5 @@
+// Лабораторная работа № 1. Вариант 6.
+// Выполнил: Горбатовских Я. А., группа ПИ-63.
 #include <iostream>
 #include <cmath>
 using namespace std;
