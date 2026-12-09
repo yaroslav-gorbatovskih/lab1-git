@@ -9,6 +9,11 @@ double equilateralArea(double a) {
     return (sqrt(3.0) / 4.0) * a * a;
 }
 
+// Периметр равностороннего треугольника со стороной a
+double equilateralPerimeter(double a) {
+    return 3.0 * a;
+}
+
 // ===== Главная функция: меню =====
 
 int main() {
@@ -17,12 +22,23 @@ int main() {
 
     do {
         cout << "\n=== Вариант 6: равносторонний треугольник ===\n";
+        cout << "2. Периметр\n";
         cout << "1. Площадь\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
 
         switch (choice) {
+            case 2:
+                cout << "Введите сторону a: ";
+                cin >> a;
+                if (a <= 0) {
+                    cout << "Ошибка: сторона должна быть больше 0.\n";
+                }
+                else {
+                    cout << "Периметр = " << equilateralPerimeter(a) << "\n";
+                }
+                break;
             case 1:
                 cout << "Введите сторону a: ";
                 cin >> a;
